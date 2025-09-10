@@ -1,0 +1,17 @@
+{
+  "name": "solardriver",
+  "version": "1.0.0",
+  "description": "a dataset of solardrive server",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Matthew",
+  "license": "ISC",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.8",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
